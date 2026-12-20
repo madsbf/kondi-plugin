@@ -1,0 +1,22 @@
+{
+  "name": "kondi",
+  "version": "0.58.0",
+  "description": "Your kondi.run running coach in Claude: a training plan for your race or season, built from the runs your watch records, changed with you in conversation and accepted by you on a card.",
+  "author": {
+    "name": "Kondi",
+    "url": "https://kondi.run"
+  },
+  "homepage": "https://kondi.run",
+  "keywords": [
+    "running",
+    "training plan",
+    "marathon",
+    "coach",
+    "garmin"
+  ],
+  "icon": "./icon.png",
+  "documentationUrl": "https://kondi.run/docs",
+  "supportUrl": "https://kondi.run",
+  "privacyPolicyUrl": "https://kondi.run/privacy",
+  "termsOfServiceUrl": "https://kondi.run/terms"
+}

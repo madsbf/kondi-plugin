@@ -1,0 +1,14 @@
+{
+  "name": "kondi",
+  "owner": {
+    "name": "Kondi",
+    "url": "https://kondi.run"
+  },
+  "plugins": [
+    {
+      "name": "kondi",
+      "source": "./",
+      "description": "Your kondi.run running coach in Claude: a training plan for your race or season, built from the runs your watch records, changed with you in conversation and accepted by you on a card."
+    }
+  ]
+}
